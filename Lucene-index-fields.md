@@ -1,4 +1,4 @@
-#Document fields
+# Document fields
 * Class - name of class
 * Method - name of method
 * Element - name of element (such as method name, field name)
@@ -10,12 +10,12 @@
   * Parameter
   * Local variable
 
-#Info I want to store
+# Info I want to store
 * Method invocations
 * Parameters
 * Local variables
 
-#Info I want to store about variables
+# Info I want to store about variables
 * Scope (such as if within a specific "if" or "for" block
 * Effectively final? (useful for Streams; there's a field)
 * "Constant" (JDT has way to get value)
